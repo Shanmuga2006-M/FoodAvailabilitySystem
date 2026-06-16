@@ -1,0 +1,189 @@
+.ngo-section { padding-bottom: 60px; }
+
+.ngo-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+  justify-content: center;
+}
+
+.ngo-tab {
+  padding: 10px 24px;
+  border: 2px solid rgba(0, 0, 0, 0.06);
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.6);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: var(--transition);
+}
+.ngo-tab:hover {
+  border-color: var(--green);
+  color: var(--green-dark);
+}
+.ngo-tab.active {
+  background: linear-gradient(135deg, var(--green-light), rgba(74, 222, 128, 0.2));
+  border-color: var(--green-mid);
+  color: var(--green-dark);
+}
+
+.ngo-form {
+  max-width: 700px;
+  margin: 0 auto;
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  box-shadow: var(--shadow-sm);
+}
+
+.ngo-form .form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+.ngo-form .form-group { display: flex; flex-direction: column; gap: 6px; }
+.ngo-form .form-group.full-width { grid-column: 1 / -1; }
+.ngo-form .form-group label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.ngo-form .form-group input,
+.ngo-form .form-group textarea,
+.ngo-form .form-group select {
+  padding: 12px 14px;
+  border: 2px solid rgba(0, 0, 0, 0.06);
+  border-radius: var(--radius-sm);
+  font-family: inherit;
+  font-size: 14px;
+  color: var(--text-primary);
+  background: rgba(255, 255, 255, 0.6);
+  transition: var(--transition);
+  outline: none;
+  resize: vertical;
+}
+.ngo-form .form-group input:focus,
+.ngo-form .form-group textarea:focus {
+  border-color: var(--green);
+  box-shadow: 0 0 0 4px rgba(74, 222, 128, 0.1);
+  background: var(--white);
+}
+
+.ngo-submit {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+  color: white;
+  border: none;
+  border-radius: var(--radius-sm);
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: var(--transition);
+  box-shadow: 0 4px 14px rgba(37, 99, 235, 0.25);
+}
+.ngo-submit:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(37, 99, 235, 0.35);
+}
+.ngo-submit:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Food Select */
+.order-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0 0 12px;
+}
+
+.food-select-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.food-select-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border: 2px solid rgba(0, 0, 0, 0.05);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: var(--transition);
+  background: rgba(255, 255, 255, 0.5);
+}
+.food-select-item:hover {
+  border-color: rgba(34, 197, 94, 0.2);
+}
+.food-select-item.selected {
+  border-color: var(--green-mid);
+  background: rgba(220, 252, 231, 0.2);
+}
+.food-select-item input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--green-mid);
+  flex-shrink: 0;
+}
+.food-select-item strong {
+  font-size: 13px;
+  color: var(--text-primary);
+  display: block;
+}
+.food-select-item span {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.fade-section {
+  animation: fade-in 0.3s ease;
+}
+
+@media (max-width: 640px) {
+  .ngo-form .form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ── Order tab additions ── */
+.order-count-badge {
+  display: inline-block;
+  background: #ebf8ff;
+  color: #2b6cb0;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 10px;
+  border-radius: 20px;
+  margin-left: 10px;
+  vertical-align: middle;
+}
+
+.food-expiry {
+  display: inline-block;
+  font-size: 10px;
+  color: #ed8936;
+  margin-left: 8px;
+  font-weight: 600;
+}
+
+.ngo-empty {
+  text-align: center;
+  color: var(--text-muted);
+  padding: 32px 16px;
+  font-size: 14px;
+  font-style: italic;
+}
+

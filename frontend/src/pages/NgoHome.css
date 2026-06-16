@@ -1,0 +1,101 @@
+.role-page {
+  min-height: 100vh;
+  background: #f8fafc;
+  display: flex;
+  flex-direction: column;
+}
+
+.role-main {
+  flex: 1;
+  padding-top: 72px; /* below fixed navbar */
+}
+
+/* ── Hero Banner ── */
+.role-hero {
+  padding: 48px 32px 40px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.ngo-hero {
+  background: linear-gradient(135deg, #1a365d 0%, #2a4365 50%, #1e3a5f 100%);
+}
+
+.role-hero::before {
+  content: '';
+  position: absolute;
+  top: -60px;
+  right: -60px;
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.role-hero::after {
+  content: '';
+  position: absolute;
+  bottom: -80px;
+  left: -40px;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.role-hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+.role-hero-icon {
+  font-size: 3rem;
+  display: block;
+  margin-bottom: 16px;
+}
+
+.role-hero-title {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: #fff;
+  margin: 0 0 12px;
+}
+
+.role-hero-subtitle {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.8);
+  max-width: 560px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* ── Footer ── */
+.role-footer {
+  background: #1a202c;
+  color: rgba(255,255,255,0.7);
+  text-align: center;
+  padding: 32px 24px;
+  font-size: 0.875rem;
+}
+
+.role-footer .footer-logo {
+  font-size: 1.5rem;
+  margin-right: 6px;
+}
+
+.role-footer .footer-name {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.role-footer p {
+  margin: 8px 0 0;
+}
+
+.role-footer .footer-copy {
+  margin-top: 4px;
+  font-size: 0.8rem;
+  opacity: 0.5;
+}

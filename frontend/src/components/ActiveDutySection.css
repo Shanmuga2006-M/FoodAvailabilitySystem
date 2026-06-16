@@ -1,0 +1,198 @@
+.duty-section {
+  padding: 48px 32px;
+  background: #f8fafc;
+}
+
+/* ── Volunteer ID card ── */
+.duty-vol-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: linear-gradient(135deg, #2c5282, #3182ce);
+  color: #fff;
+  border-radius: 16px;
+  padding: 20px 28px;
+  margin-bottom: 32px;
+  max-width: 600px;
+}
+
+.duty-vol-icon { font-size: 2rem; }
+
+.duty-vol-card > div strong { display: block; font-size: 1.1rem; }
+
+.duty-vol-id {
+  font-size: 0.8rem;
+  opacity: 0.8;
+  font-family: monospace;
+  letter-spacing: 1px;
+}
+
+.duty-vol-stats {
+  margin-left: auto;
+  display: flex;
+  gap: 8px;
+  font-size: 0.875rem;
+  opacity: 0.9;
+}
+
+/* ── Tabs ── */
+.duty-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+}
+
+.duty-tab {
+  padding: 10px 22px;
+  border-radius: 40px;
+  border: 2px solid #e2e8f0;
+  background: #fff;
+  color: #4a5568;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.duty-tab:hover { border-color: #4299e1; color: #2b6cb0; }
+
+.duty-tab.active {
+  background: linear-gradient(135deg, #2c5282, #4299e1);
+  border-color: transparent;
+  color: #fff;
+  box-shadow: 0 4px 14px rgba(66, 153, 225, 0.35);
+}
+
+.duty-tab-badge {
+  background: rgba(255,255,255,0.25);
+  border-radius: 10px;
+  padding: 2px 7px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.duty-tab.active .duty-tab-badge { background: rgba(255,255,255,0.3); }
+
+/* ── Grid ── */
+.duty-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+/* ── Order Card ── */
+.duty-card {
+  background: #fff;
+  border-radius: 16px;
+  border: 2px solid #e2e8f0;
+  padding: 20px;
+  transition: all 0.25s;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.duty-card:hover {
+  box-shadow: 0 8px 28px rgba(0,0,0,0.08);
+  transform: translateY(-2px);
+}
+
+.duty-card.status-pending { border-left: 4px solid #ed8936; }
+.duty-card.status-claimed  { border-left: 4px solid #4299e1; }
+.duty-card.status-completed{ border-left: 4px solid #48bb78; }
+
+.duty-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.duty-order-id {
+  font-size: 0.75rem;
+  font-family: monospace;
+  color: #718096;
+  background: #f7fafc;
+  padding: 3px 8px;
+  border-radius: 6px;
+}
+
+.duty-status-badge {
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 20px;
+}
+
+.badge-pending   { background: #fef3c7; color: #92400e; }
+.badge-claimed   { background: #ebf8ff; color: #2c5282; }
+.badge-completed { background: #f0fff4; color: #276749; }
+
+.duty-food { font-size: 0.95rem; color: #1a202c; margin: 0; }
+
+.duty-route {
+  font-size: 0.85rem;
+  color: #4a5568;
+  margin: 0;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.duty-pin { font-size: 0.8rem; white-space: nowrap; flex-shrink: 0; }
+
+.duty-vol { font-size: 0.85rem; color: #4a5568; margin: 0; }
+
+/* ── Rating & Feedback ── */
+.duty-feedback { margin-top: 4px; }
+.duty-stars { font-size: 1rem; letter-spacing: 2px; }
+.duty-feedback-text {
+  font-size: 0.825rem;
+  color: #718096;
+  font-style: italic;
+  margin: 4px 0 0;
+}
+
+/* ── Buttons ── */
+.duty-btn {
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s;
+}
+
+.claim-btn    { background: linear-gradient(135deg, #ed8936, #dd6b20); color: #fff; }
+.claim-btn:hover { transform: translateY(-1px); box-shadow: 0 4px 12px rgba(237,137,54,0.4); }
+
+.complete-btn { background: linear-gradient(135deg, #48bb78, #276749); color: #fff; }
+.complete-btn:hover { box-shadow: 0 4px 12px rgba(72,187,120,0.4); }
+
+.route-btn    { background: linear-gradient(135deg, #4299e1, #2b6cb0); color: #fff; }
+.route-btn:hover { box-shadow: 0 4px 12px rgba(66,153,225,0.4); }
+
+.secondary-btn {
+  background: #f7fafc;
+  color: #4a5568;
+  border: 2px solid #e2e8f0;
+}
+
+.duty-card-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+
+/* ── Route map panel ── */
+.route-map-panel { display: flex; flex-direction: column; gap: 16px; }
+.route-map-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+
+/* ── Empty state ── */
+.duty-empty {
+  text-align: center;
+  padding: 56px 24px;
+  color: #a0aec0;
+}
+.duty-empty span { font-size: 3rem; display: block; margin-bottom: 12px; }
+.duty-empty p { font-size: 0.95rem; }

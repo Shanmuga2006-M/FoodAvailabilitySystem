@@ -1,0 +1,98 @@
+.individual-hero {
+  background: linear-gradient(135deg, #276749 0%, #2f855a 50%, #1c4532 100%);
+}
+
+.volunteer-hero {
+  background: linear-gradient(135deg, #2c5282 0%, #3182ce 50%, #1a365d 100%);
+}
+
+.customer-hero {
+  background: linear-gradient(135deg, #6b2fa0 0%, #805ad5 50%, #44337a 100%);
+}
+
+/* ── Sub-role picker ── */
+.sub-role-picker {
+  max-width: 700px;
+  margin: 56px auto;
+  padding: 0 24px;
+  text-align: center;
+}
+
+.sub-role-heading {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #1a202c;
+  margin-bottom: 32px;
+}
+
+.sub-role-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+@media (max-width: 540px) {
+  .sub-role-cards { grid-template-columns: 1fr; }
+}
+
+.sub-role-card {
+  background: #fff;
+  border: 2px solid #e2e8f0;
+  border-radius: 20px;
+  padding: 36px 24px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.sub-role-card:hover {
+  border-color: #48bb78;
+  box-shadow: 0 12px 40px rgba(72, 187, 120, 0.18);
+  transform: translateY(-4px);
+}
+
+.sub-role-icon {
+  font-size: 2.8rem;
+}
+
+.sub-role-label {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #1a202c;
+  margin: 0;
+}
+
+.sub-role-desc {
+  font-size: 0.875rem;
+  color: #718096;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.sub-role-arrow {
+  margin-top: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #38a169;
+}
+
+/* ── Switch role button inside hero ── */
+.switch-sub-role-btn {
+  margin-top: 20px;
+  background: rgba(255,255,255,0.15);
+  border: 1px solid rgba(255,255,255,0.4);
+  color: #fff;
+  padding: 8px 20px;
+  border-radius: 20px;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.switch-sub-role-btn:hover {
+  background: rgba(255,255,255,0.25);
+}

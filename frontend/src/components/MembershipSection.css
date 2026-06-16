@@ -1,0 +1,354 @@
+.membership-section { padding-bottom: 60px; }
+
+.plan-category {
+  margin-bottom: 48px;
+}
+
+.plan-category-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 20px;
+}
+.plan-category-title span { font-size: 24px; }
+
+.plans-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.plan-card {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(16px);
+  border: 2px solid rgba(0, 0, 0, 0.05);
+  border-radius: var(--radius-lg);
+  padding: 32px 28px;
+  position: relative;
+  transition: var(--transition);
+  display: flex;
+  flex-direction: column;
+}
+.plan-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+.plan-card.popular {
+  border-color: var(--green-mid);
+  box-shadow: 0 0 0 1px var(--green-mid), var(--shadow-md);
+  background: rgba(220, 252, 231, 0.15);
+}
+
+.popular-badge {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: linear-gradient(135deg, var(--green-mid), var(--green-dark));
+  color: white;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 16px;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+.plan-tier {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0 0 12px;
+}
+
+.plan-price {
+  margin-bottom: 20px;
+}
+.plan-amount {
+  font-size: 32px;
+  font-weight: 800;
+  background: linear-gradient(135deg, var(--green-dark), var(--yellow-warm));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.plan-duration {
+  font-size: 14px;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.plan-benefits {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 24px;
+  flex: 1;
+}
+.plan-benefits li {
+  font-size: 13px;
+  color: var(--text-secondary);
+  padding: 6px 0;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.03);
+}
+.plan-benefits li:last-child { border-bottom: none; }
+
+.benefit-check {
+  color: var(--green-mid);
+  font-weight: 700;
+  font-size: 14px;
+  flex-shrink: 0;
+}
+
+.plan-buy-btn {
+  width: 100%;
+  padding: 13px;
+  border: 2px solid rgba(0, 0, 0, 0.08);
+  border-radius: var(--radius-sm);
+  background: transparent;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-primary);
+  cursor: pointer;
+  transition: var(--transition);
+}
+.plan-buy-btn:hover {
+  border-color: var(--green-mid);
+  color: var(--green-dark);
+  background: rgba(220, 252, 231, 0.3);
+}
+.plan-buy-btn.primary {
+  background: linear-gradient(135deg, var(--green-mid), var(--green-dark));
+  color: white;
+  border: none;
+  box-shadow: 0 4px 14px rgba(22, 163, 74, 0.3);
+}
+.plan-buy-btn.primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(22, 163, 74, 0.4);
+}
+
+/* ===== Modal ===== */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 500;
+  animation: fade-in 0.2s ease;
+}
+
+.modal-card {
+  background: white;
+  border-radius: var(--radius-lg);
+  padding: 40px 36px;
+  max-width: 400px;
+  width: 90%;
+  text-align: center;
+  position: relative;
+  animation: card-enter 0.3s ease;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+}
+
+.modal-close {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+  background: none;
+  border: none;
+  font-size: 18px;
+  color: var(--text-muted);
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 6px;
+  transition: var(--transition);
+}
+.modal-close:hover {
+  background: rgba(0, 0, 0, 0.05);
+  color: var(--text-primary);
+}
+
+.modal-icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.modal-card h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0 0 12px;
+}
+
+.modal-detail {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin: 0 0 4px;
+}
+
+.modal-price {
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--green-dark);
+  margin: 0 0 24px;
+}
+.modal-price span {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.modal-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.modal-cancel {
+  flex: 1;
+  padding: 12px;
+  border: 2px solid rgba(0, 0, 0, 0.08);
+  border-radius: var(--radius-sm);
+  background: transparent;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: var(--transition);
+}
+.modal-cancel:hover {
+  background: rgba(0, 0, 0, 0.03);
+}
+
+.modal-confirm {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: var(--radius-sm);
+  background: linear-gradient(135deg, var(--green-mid), var(--green-dark));
+  color: white;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: var(--transition);
+}
+.modal-confirm:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 14px rgba(22, 163, 74, 0.3);
+}
+
+.modal-note {
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-top: 16px;
+  font-style: italic;
+}
+
+@media (max-width: 768px) {
+  .plans-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ── Active membership / contract banner ── */
+.active-membership-banner {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  background: linear-gradient(135deg, #276749, #2f855a);
+  color: #fff;
+  padding: 14px 22px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 28px;
+}
+.mock-note {
+  font-size: 11px;
+  font-weight: 400;
+  opacity: 0.75;
+  font-style: italic;
+  margin-left: 6px;
+}
+
+/* ── Active plan card highlight ── */
+.plan-card.active-plan {
+  border-color: #48bb78;
+  box-shadow: 0 0 0 3px rgba(72,187,120,0.2), 0 8px 32px rgba(0,0,0,0.08);
+}
+.active-plan-badge {
+  position: absolute;
+  top: -12px;
+  right: 16px;
+  background: #48bb78;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 20px;
+}
+
+/* ── Payout disclaimer banner ── */
+.payout-disclaimer {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background: #fffbeb;
+  border: 1.5px solid #fbbf24;
+  border-radius: 12px;
+  padding: 14px 18px;
+  margin-bottom: 28px;
+  font-size: 13px;
+  color: #78350f;
+  line-height: 1.5;
+}
+.payout-disclaimer span { font-size: 1.2rem; flex-shrink: 0; margin-top: 2px; }
+.payout-disclaimer p { margin: 0; }
+
+/* ── Payout amount colour (green = you receive money) ── */
+.payout-amount {
+  background: linear-gradient(135deg, #276749, #38a169) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  background-clip: text !important;
+}
+
+/* ── Payout accept button ── */
+.payout-btn { border-color: #38a169; color: #276749; }
+.payout-btn:hover {
+  background: rgba(240,255,244,0.7) !important;
+  border-color: #38a169 !important;
+  color: #276749 !important;
+}
+.payout-btn.primary {
+  background: linear-gradient(135deg, #38a169, #276749) !important;
+  color: #fff !important;
+  border: none !important;
+}
+
+/* ── Plan description line ── */
+.plan-desc {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin: 0 0 16px;
+  line-height: 1.5;
+}
+
+/* ── Disabled buy button ── */
+.plan-buy-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none !important;
+  box-shadow: none !important;
+}
+

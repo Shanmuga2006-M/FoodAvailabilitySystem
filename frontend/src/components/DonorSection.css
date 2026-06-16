@@ -1,0 +1,219 @@
+.donor-section { padding-bottom: 60px; }
+
+.donor-layout {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.donor-form {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  box-shadow: var(--shadow-sm);
+}
+
+.form-title {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0 0 20px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+.form-group { display: flex; flex-direction: column; gap: 6px; }
+.form-group.full-width { grid-column: 1 / -1; }
+
+.form-group label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 12px 14px;
+  border: 2px solid rgba(0, 0, 0, 0.06);
+  border-radius: var(--radius-sm);
+  font-family: inherit;
+  font-size: 14px;
+  color: var(--text-primary);
+  background: rgba(255, 255, 255, 0.6);
+  transition: var(--transition);
+  outline: none;
+}
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: var(--green);
+  box-shadow: 0 0 0 4px rgba(74, 222, 128, 0.1);
+  background: var(--white);
+}
+
+.form-group input::placeholder { color: var(--text-muted); }
+
+.donor-submit {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, var(--yellow-warm), var(--yellow));
+  color: var(--text-primary);
+  border: none;
+  border-radius: var(--radius-sm);
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: var(--transition);
+  box-shadow: 0 4px 14px rgba(234, 179, 8, 0.25);
+}
+.donor-submit:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(234, 179, 8, 0.35);
+}
+
+/* Recent Donations */
+.donor-recent {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  box-shadow: var(--shadow-sm);
+}
+
+.donation-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.donation-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 16px;
+  background: rgba(255, 255, 255, 0.6);
+  border: 1px solid rgba(0, 0, 0, 0.04);
+  border-radius: var(--radius-sm);
+  transition: var(--transition);
+}
+.donation-card:hover {
+  box-shadow: var(--shadow-sm);
+}
+
+.donation-info strong {
+  font-size: 14px;
+  color: var(--text-primary);
+  display: block;
+}
+.donation-info p {
+  font-size: 12px;
+  color: var(--text-secondary);
+  margin: 2px 0 0;
+}
+.donation-time {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.donation-status {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+.status-available {
+  background: rgba(220, 252, 231, 0.6);
+  color: var(--green-dark);
+}
+.status-picked-up {
+  background: rgba(254, 249, 195, 0.6);
+  color: var(--yellow-warm);
+}
+
+@media (max-width: 768px) {
+  .donor-layout {
+    grid-template-columns: 1fr;
+  }
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ── Donor Category field ── */
+.donor-category-group { margin-bottom: 4px; }
+
+.donor-category-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 6px;
+}
+@media (max-width: 560px) {
+  .donor-category-cards { grid-template-columns: 1fr; }
+}
+
+.donor-cat-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 14px 16px;
+  border: 2px solid rgba(0,0,0,0.06);
+  border-radius: 12px;
+  background: rgba(255,255,255,0.6);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.donor-cat-card input[type="radio"] { margin-top: 3px; flex-shrink: 0; accent-color: #38a169; }
+.donor-cat-card strong { display: block; font-size: 13px; color: var(--text-primary); }
+.donor-cat-card p { font-size: 11px; color: var(--text-secondary); margin: 3px 0 0; }
+.donor-cat-card.selected {
+  border-color: #38a169;
+  background: rgba(240,255,244,0.7);
+  box-shadow: 0 0 0 3px rgba(56,161,105,0.12);
+}
+
+/* ── Contract warning / badge ── */
+.donor-contract-warning {
+  background: #fff5f5;
+  border: 1.5px solid #fc8181;
+  border-radius: 10px;
+  padding: 12px 16px;
+  font-size: 13px;
+  color: #c53030;
+  margin-bottom: 12px;
+}
+.donor-contract-badge {
+  background: #f0fff4;
+  border: 1.5px solid #68d391;
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-size: 13px;
+  color: #276749;
+  margin-bottom: 12px;
+}
+
+/* ── Donor category tag in recent list ── */
+.donor-cat-tag {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 10px;
+  margin-top: 4px;
+}
+.cat-wedding   { background: #fef3c7; color: #92400e; }
+.cat-commercial{ background: #ebf8ff; color: #2b6cb0; }
+
